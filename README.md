@@ -1,12 +1,14 @@
 # Portfolio, Len Vogels
 
-Vue 3, Three.js and Vite. No tracking, and nothing loads from third parties.
+Vue 3, WebGL and Vite. No tracking, and nothing loads from third parties.
 
     npm install
     npm run dev      # work on it locally
     npm run build    # creates dist/, upload its contents to the web host
 
-Edit projects in `src/projects.js`, other text in `src/App.vue`, colours in `src/style.css`.
+- Text: `src/App.vue`, attack desktop and terminal: `src/HackerDesktop.vue`
+- Colours: `src/palette.css`, reusable in other projects
+- Dots: `src/dots.js` moves them, `src/shapes.js` draws the shapes
 
 ## Publishing
 

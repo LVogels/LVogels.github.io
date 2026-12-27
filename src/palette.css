@@ -1,0 +1,23 @@
+/* ---------------------------------------------------------------
+   Len Vogels, colour palette. Copy this file into any project.
+
+   Blue is the lead, black is the stage, amber is the attacker.
+   Contrast (WCAG):  white on blue-500 4.7:1   night on amber 11.4:1
+                     blue-300 on night 9.1:1   night on ice 18.5:1
+   Rule of thumb: 60% night or ice, 30% blue, 10% amber.
+   Red is only for something that is really wrong.
+   --------------------------------------------------------------- */
+:root {
+  --night: #05090e;      /* main dark background */
+  --steel: #101c28;      /* raised surfaces on night */
+  --blue-900: #04304f;
+  --blue-700: #005488;   /* links and text on light */
+  --blue-500: #0078bf;   /* the blue: fills, buttons, big areas */
+  --blue-300: #5cb8f0;   /* text and accents on night */
+  --blue-100: #cfe9fa;
+  --ice: #f0f7fc;        /* main light background */
+  --mist: #a3b6c5;       /* quiet text on night */
+  --amber: #ffb627;      /* attack side, highlights */
+  --amber-700: #8a5a00;  /* amber text on light */
+  --red: #ff5449;        /* errors and alarms only */
+}
